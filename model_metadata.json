@@ -1,0 +1,21 @@
+{
+  "proyecto": "HelpDesk AI - Enrutador Inteligente de Tickets (NLP)",
+  "dataset": {
+    "nombre": "Banking77 (Hugging Face: mteb/banking77)",
+    "registros_totales": 13069,
+    "clases": [
+      "Cuenta y Soporte General",
+      "Facturación y Reembolsos",
+      "Seguridad y Fraude",
+      "Tarjetas y Pagos",
+      "Transferencias y Depósitos"
+    ]
+  },
+  "modelo": {
+    "arquitectura": "Embedding + GlobalAveragePooling1D + Dense + Dropout (TensorFlow/Keras)",
+    "vocab_size": 2342,
+    "max_length": 50,
+    "epochs_ejecutados": 9,
+    "accuracy_test": 0.9128
+  }
+}
